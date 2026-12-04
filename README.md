@@ -24,3 +24,9 @@ a queen, choose a color with `H` (red hearts), `A` (green acorns), `L` (blue
 leaves), or `B` (yellow bells). Cards use these colored letter labels instead
 of suit symbols, so they remain distinguishable in Windows consoles without
 Unicode suit-glyph support.
+
+### How to play ###
+
+Use the .exe to play. You should open the game in a terminal to see who wins.
+
+Have fun
