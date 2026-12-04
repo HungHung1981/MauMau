@@ -25,6 +25,8 @@ leaves), or `B` (yellow bells). Cards use these colored letter labels instead
 of suit symbols, so they remain distinguishable in Windows consoles without
 Unicode suit-glyph support.
 
+With code by Tech-Mouse. Additional code by Visual Studio Code and ist Copilot. They are very cool. Thanks to JC and them.
+
 ### How to play ###
 
 Use the .exe to play. You should open the game in a terminal to see who wins.
