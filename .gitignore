@@ -1,0 +1,10 @@
+.vscode
+*.out
+CMakeFiles
+Makefile
+CMakeCache.txt
+*.cmake
+Mau-Mau
+Mau-MauTests
+Mau-Mau.exe
+/build/
