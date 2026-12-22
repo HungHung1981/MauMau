@@ -17,6 +17,17 @@ TEST_CASE("Game.h", "[Game]") {
         REQUIRE(game.getDeck().getThrown().size() == 0);
         REQUIRE(game.getDeck().getNumberOfAvailableCards() == 32 - (4*numberOfPlayers));
     }
+
+    SECTION("Game supports a mixed human and AI table") {
+        const PlayerSetup setup{true, false, true};
+        game.prepare(setup);
+
+        const std::vector<AbstractPlayer*> players = game.getPlayers();
+        REQUIRE(players.size() == 3);
+        REQUIRE(players[0]->getIsHuman());
+        REQUIRE_FALSE(players[1]->getIsHuman());
+        REQUIRE(players[2]->getIsHuman());
+    }
 }
 
 TEST_CASE("Deck.h", "[Deck]") {

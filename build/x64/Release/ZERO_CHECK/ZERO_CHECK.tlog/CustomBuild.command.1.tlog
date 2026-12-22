@@ -1,0 +1,10 @@
+^F:\MAUMAU\BUILD\CMAKEFILES\E476F96CC90347B667026A2F7D085448\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SF:/MauMau -BF:/MauMau/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file F:/MauMau/build/cmake-example.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

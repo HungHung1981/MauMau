@@ -16,14 +16,20 @@ requires Windows system libraries and a compatible Windows architecture. The
 same CMake project can also be built on Linux with an available C++ compiler,
 but that produces a Linux executable rather than a Windows `.exe`.
 
-On startup, enter 2-6 players and choose whether to include AI opponents. Player 1
-is human; when AI is enabled, the remaining players are controlled by the
-integrated AI. During a human turn, the game displays the available keys:
-choose a numbered card, press `T` to take a card, or `Q` to quit. After playing
-a queen, choose a color with `H` (red hearts), `A` (green acorns), `L` (blue
-leaves), or `B` (yellow bells). Cards use these colored letter labels instead
-of suit symbols, so they remain distinguishable in Windows consoles without
-Unicode suit-glyph support.
+On startup, choose MauMau, UNO, or Skip-Bo; then choose 2-6 players and set
+each seat to Human or AI. Human players share the keyboard and pass the game
+between turns. Each game shows its available actions during play.
+
+MauMau uses numbered card choices, `T` to draw, and `Q` to quit. After playing a
+queen, choose `H` (red hearts), `A` (green acorns), `L` (blue leaves), or `B`
+(yellow bells). Cards use colored letter labels instead of suit symbols, so
+they remain distinguishable in Windows consoles without Unicode suit-glyph
+support.
+
+UNO matches colors or numbers and includes Skip, Reverse, Draw Two, Wild, and
+Wild Draw Four cards. A Wild Draw Four can be challenged; draw cards do not
+stack. Skip-Bo uses 1-12 building piles, wild Skip-Bo cards, four discard
+piles per player, and personal stock piles. Empty your stock pile to win.
 
 With code by Tech-Mouse. Additional code by Visual Studio Code and ist Copilot. They are very cool. Thanks to JC and them.
 

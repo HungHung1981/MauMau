@@ -6,6 +6,7 @@
 #include "AbstractPlayer.h"
 #include "HumanPlayer.h"
 #include "AIPlayer.h"
+#include "PlayerSetup.h"
 
 // chooses the right argument for system() call to clear the console
 #if defined(_WIN32)
@@ -83,6 +84,13 @@ public:
      * @param isAI whether to include AI players
      */
     void prepare(const size_t& numOfPlayers, const bool& isAI);
+
+    /**
+     * @brief Prepares the game with an explicit human/AI choice for each seat
+     *
+     * @param humanPlayers true for a human-controlled seat, false for AI
+     */
+    void prepare(const PlayerSetup& humanPlayers);
 
     /**
      * @brief Main game loop

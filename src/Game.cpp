@@ -2,17 +2,21 @@
 #include "../except/CardNotFound.h"
 
 void Game::prepare(const size_t& numOfPlayers, const bool& isAI) {
+    PlayerSetup humanPlayers(numOfPlayers, !isAI);
+    if (isAI && !humanPlayers.empty()) {
+        humanPlayers[0] = true;
+    }
+    prepare(humanPlayers);
+}
+
+void Game::prepare(const PlayerSetup& humanPlayers) {
     // create a deck and first player that is always human
     gameDeck = Deck();
-    players.push_back(new HumanPlayer((size_t)1));
-
-    // based on AI choice, either all other players are human or AI
-    for (size_t i = 1; i < numOfPlayers; ++i) {
-        if (isAI) {
-            players.push_back(new AIPlayer((size_t)i + 1));
-        }
-        else {
-            players.push_back(new HumanPlayer((size_t)i + 1));
+    for (size_t i = 0; i < humanPlayers.size(); ++i) {
+        if (humanPlayers[i]) {
+            players.push_back(new HumanPlayer(i + 1));
+        } else {
+            players.push_back(new AIPlayer(i + 1));
         }
     }
 
@@ -32,6 +36,13 @@ void Game::play() {
     while (!finished) {
         onTurn = players[playerOnTurn];
         try {
+            if (onTurn->getIsHuman()) {
+                system(clr);
+                std::cout << "Pass the game to Player " << onTurn->getNum()
+                    << " and press Enter when ready." << std::endl;
+                std::string ready;
+                std::getline(std::cin >> std::ws, ready);
+            }
             playRound(*onTurn);
         }
         catch (const Quit& e) {

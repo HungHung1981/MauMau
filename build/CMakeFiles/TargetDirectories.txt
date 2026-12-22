@@ -1,0 +1,5 @@
+F:/MauMau/build/CMakeFiles/Mau-Mau.dir
+F:/MauMau/build/CMakeFiles/Mau-MauTests.dir
+F:/MauMau/build/CMakeFiles/RUN_TESTS.dir
+F:/MauMau/build/CMakeFiles/ALL_BUILD.dir
+F:/MauMau/build/CMakeFiles/ZERO_CHECK.dir

@@ -16,6 +16,11 @@ set(core-files
     ${SRC}Card.cpp
     ${SRC}Deck.cpp
     ${SRC}Game.cpp
+    ${SRC}SkipBoGame.cpp
+    ${SRC}UnoGame.cpp
+    ${SRC}PlayerSetup.h
+    ${SRC}SkipBoGame.h
+    ${SRC}UnoGame.h
     # hlavičkové soubory jsou pro IDE
     ${SRC}AbstractPlayer.h
     ${SRC}AIPlayer.h
