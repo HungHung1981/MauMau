@@ -5,6 +5,27 @@
 #include <cstddef>
 #include <vector>
 
+namespace uno_rules {
+
+inline std::size_t nextPlayerIndex(
+    std::size_t currentPlayer,
+    std::size_t playerCount,
+    int direction,
+    std::size_t steps) {
+    if (playerCount == 0) return 0;
+    std::size_t next = currentPlayer;
+    for (std::size_t i = 0; i < steps; ++i) {
+        if (direction >= 0) {
+            next = (next + 1) % playerCount;
+        } else {
+            next = (next + playerCount - 1) % playerCount;
+        }
+    }
+    return next;
+}
+
+}
+
 class UnoGame {
     struct Card {
         int color;

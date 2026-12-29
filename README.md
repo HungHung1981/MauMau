@@ -28,8 +28,10 @@ support.
 
 UNO matches colors or numbers and includes Skip, Reverse, Draw Two, Wild, and
 Wild Draw Four cards. A Wild Draw Four can be challenged; draw cards do not
-stack. Skip-Bo uses 1-12 building piles, wild Skip-Bo cards, four discard
-piles per player, and personal stock piles. Empty your stock pile to win.
+stack. UNO includes two copies of each colored number/action card, as in the
+standard deck. Skip-Bo uses 1-12 building piles, wild Skip-Bo cards, four
+discard piles per player, and personal stock piles. Empty your stock pile to
+win.
 
 With code by Tech-Mouse. Additional code by Visual Studio Code and ist Copilot. They are very cool. Thanks to JC and them.
 

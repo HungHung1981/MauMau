@@ -171,12 +171,8 @@ void UnoGame::chooseWildColor() {
 }
 
 void UnoGame::advance(std::size_t count) {
-    const int size = static_cast<int>(players.size());
-    int next = static_cast<int>(currentPlayer);
-    for (std::size_t i = 0; i < count; ++i) {
-        next = (next + direction + size) % size;
-    }
-    currentPlayer = static_cast<std::size_t>(next);
+    currentPlayer = uno_rules::nextPlayerIndex(
+        currentPlayer, players.size(), direction, count);
 }
 
 void UnoGame::applyCard(Card card) {
@@ -196,7 +192,7 @@ void UnoGame::applyCard(Card card) {
     if (value == 13 || value == 14) chooseWildColor();
 
     if (value == 10) {
-        advance(players.size() == 2 ? 2 : 1);
+        advance(2);
         return;
     }
     if (value == 11) {
@@ -363,7 +359,8 @@ void UnoGame::play() {
         return;
     }
     std::cout << "UNO: match the color or number. Skip, Reverse, +2, Wild, and Wild+4 have special effects.\n"
-        << "Wild+4 may be challenged. Draw cards do not stack. Call UNO automatically when one card remains.\n";
+        << "Wild+4 may be challenged. Draw cards do not stack. Call UNO automatically when one card remains.\n"
+        << "Each colored number and action card appears twice in the deck; duplicate cards are normal.\n";
     while (true) {
         if (players[currentPlayer].human) {
             std::cout << "Pass the game to Player " << currentPlayer + 1

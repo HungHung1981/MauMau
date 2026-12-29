@@ -1,23 +1,23 @@
-Start testing: Dec 22 19:33 Mitteleuropäische Zeit
+Start testing: Dec 29 17:46 Mitteleuropäische Zeit
 ----------------------------------------------------------
 1/1 Testing: tests
 1/1 Test: tests
 Command: "F:/MauMau/build/Release/Mau-MauTests.exe"
 Directory: F:/MauMau/build
-"tests" start time: Dec 22 19:33 Mitteleuropäische Zeit
+"tests" start time: Dec 29 17:46 Mitteleuropäische Zeit
 Output:
 ----------------------------------------------------------
-Randomness seeded to: 4247319067
+Randomness seeded to: 3982210937
 Invalid card, please choose another one or take a card
 ===============================================================================
-All tests passed (71 assertions in 5 test cases)
+All tests passed (76 assertions in 6 test cases)
 
 <end of output>
-Test time =   5.22 sec
+Test time =   6.73 sec
 ----------------------------------------------------------
 Test Passed.
-"tests" end time: Dec 22 19:33 Mitteleuropäische Zeit
-"tests" time elapsed: 00:00:05
+"tests" end time: Dec 29 17:47 Mitteleuropäische Zeit
+"tests" time elapsed: 00:00:06
 ----------------------------------------------------------
 
-End testing: Dec 22 19:33 Mitteleuropäische Zeit
+End testing: Dec 29 17:47 Mitteleuropäische Zeit

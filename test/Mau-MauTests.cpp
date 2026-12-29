@@ -1,4 +1,5 @@
 #include "../src/Game.h"
+#include "../src/UnoGame.h"
 
 #include "catch.hpp"
 
@@ -78,6 +79,19 @@ TEST_CASE("Card color labels", "[Cards]") {
         << Card(CardColor::BELL, 11);
 
     REQUIRE(cards.str() == "H-7, A-A, L-Q, B-J");
+}
+
+TEST_CASE("UNO turn advancement", "[UNO]") {
+    SECTION("Skip advances past one player in games of every size") {
+        REQUIRE(uno_rules::nextPlayerIndex(0, 2, 1, 2) == 0);
+        REQUIRE(uno_rules::nextPlayerIndex(0, 3, 1, 2) == 2);
+        REQUIRE(uno_rules::nextPlayerIndex(0, 4, 1, 2) == 2);
+    }
+
+    SECTION("Turn advancement follows the current direction") {
+        REQUIRE(uno_rules::nextPlayerIndex(0, 3, -1, 1) == 2);
+        REQUIRE(uno_rules::nextPlayerIndex(2, 3, -1, 2) == 0);
+    }
 }
 
 TEST_CASE("HumanPlayer.h", "[Players]") {
